@@ -1,0 +1,168 @@
+/* Copyright Aleh Belko 
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License. */
+html, body{
+	height: 100%;
+	width: 100%;
+	margin: 0;
+    padding: 0;
+}
+
+body {
+	-webkit-touch-callout: none;                /* prevent callout to copy image, etc when tap to hold */
+    -webkit-text-size-adjust: none;             /* prevent webkit from resizing text to fit */
+    -webkit-user-select: none; 
+	user-select: none;                  /* prevent copy paste, to allow, change 'none' to 'text' */
+    -webkit-box-sizing: border-box;
+	box-sizing: border-box;
+	font-family: 'PT Sans', sans-serif;
+	background-color: #000;
+	-ms-overflow-style: none;  /* IE и Edge */
+  	scrollbar-width: none;  /* Firefox */
+}
+body::-webkit-scrollbar {
+	display: none;
+} 
+
+/* CLASSES TO ELEMENTS ################################################################################################################## */
+.display-block {
+	display: block;
+}
+.display-none {
+	display: none;
+}
+.inline-block {
+	display: inline-block;
+}
+
+.absolute {
+	position: absolute;
+}
+
+.relative {
+	position: relative;
+}
+.fixed {
+	position: fixed;
+}
+
+/* GAME SELECTORS ######################################################################################################################## */
+#container {
+	left: 0;
+	top: 0;
+	width: 100%;
+	height: 100%;
+}
+
+.turn {
+	transform: scale(-1, 1);
+}
+
+
+/* HIDE ELEMENTS ######################################################################################################################## */
+.text_eng, .text_rus, .text_por,
+/* Saver screen ************************************************************************ */
+#game-screen-saver,
+/*#presentse-word, #studio,*/
+/* Start window ************************************************************************ */
+#game-start-window, #sw-reset, #sw-continue, #sw-start, #reset-window, #lang-wind-sw,
+/* Elements in main window ************************************************************* */
+#game-main-window, #game-click-area, #job_lvl_group,
+#joy-elem_click, #money-elem_click, #stm-elem_click, #study-elem_click,
+/* Characters and locations ************************************************************ */
+#plant_1, #plant_2, #plant_3, #plant_4, #plant_5, #cafe_1, #cafe_2, #cafe_3, #cafe_4, #cafe_5, #house_1, #house_2, #house_3, #house_4, 
+	#house_5, #entert_1, #entert_2, #entert_3, #entert_4, #entert_5, #study, #plant_study_1, #plant_study_2, #plant_study_3, #plant_study_4, 
+	#plant_study_5, #cafe_study_1, #cafe_study_2, #cafe_study_3, #cafe_study_4, #cafe_study_5,
+/* Icons joy bar */
+#icon_joy_5-main_wind, #icon_joy_4-main_wind, #icon_joy_3-main_wind, #icon_joy_2-main_wind, #icon_joy_1-main_wind,
+/* Icons joy info elem */
+#icon_joy-show_elem_5, #icon_joy-show_elem_4, #icon_joy-show_elem_3, #icon_joy-show_elem_2, #icon_joy-show_elem_1,
+/* Progress bars */
+/* #progress-bars, #progress-exp, #progress-stm, #progress-joy, #joyBar, */
+/* Char mouthes */
+#mouth-two_0_0,#mouth-two_0_1,#mouth-two_0_2,#mouth-two_0_3,#mouth-two_0_4,#mouth-two_0_5,
+#mouth-two_1_0,#mouth-two_1_1,#mouth-two_1_2,#mouth-two_1_3,#mouth-two_1_4,#mouth-two_1_5,
+#mouth-two1_2_0,#mouth-two2_2_0,#mouth-two1_2_1,#mouth-two2_2_1,#mouth-two1_2_2,#mouth-two2_2_2,#mouth-two1_2_3,#mouth-two2_2_3,#mouth-two1_2_4,#mouth-two2_2_4,#mouth-two1_2_5,#mouth-two2_2_5,
+#mouth-two_3_0,#mouth-two_3_1,#mouth-two_3_2,#mouth-two_3_3,#mouth-two_3_4,#mouth-two_3_5,
+#mouth-two_3, #mouth-teach2,
+/* Elements 1_0 location */
+#food1,#food2,#food3,#food4,
+/* Jobs data ***************************************************************************** */
+#game-menu-jobs, 
+/* #plant_job2_block,#plant_job3_block,#plant_job4_block,#plant_job5_block,#cafe_job2_block,#cafe_job3_block,#cafe_job4_block,#cafe_job5_block, */
+#game-menu-houses,
+/* Study data **************************************************************************** */
+#game-menu-studying,
+#compl_plant_study_1, #compl_plant_study_2, #compl_plant_study_3, #compl_plant_study_4, #compl_cafe_study_1, #compl_cafe_study_2, #compl_cafe_study_3, #compl_cafe_study_4,
+/* Loc study name */
+#barista-studies-main,#chef-studies-main,#cafe_owner-studies-main,#cafe_chain_owner-studies-main,#worker-studies-main,#master-studies-main,#foreman-studies-main,#plant_owner-studies-main,
+#border-worker,#border-master,#border-foreman,#border-plant_owner,#border-barista,#border-chef,#border-cafe_owner,#border-cafe_chain_owner,
+/* Entertaiment data ********************************************************************* */
+#game-menu-entertaiment,
+/* Char menu data ************************************************************************ */
+#game-menu-char,
+/* Shop menu data ************************************************************************ */
+#game-menu-shop,
+/* Info window shop */
+#watch-ads-info_wind, #ads-wait, #purch-info-elem, 
+#buy_item-info_wind, #buy-text, #buy-use-text, 
+#info-windows, #books_exp_wind, #use_item-info_wind, #purch_money-info_wind, #money-info_wind, #purch_elem,
+#exp_5-info_wind, #exp_4-info_wind, #exp_3-info_wind, #exp_2-info_wind, #exp_1-info_wind, #money_5-info_wind, #money_4-info_wind, #money_3-info_wind, #money_2-info_wind, #money_1-info_wind, #sp_5-info_wind, #sp_4-info_wind, #sp_3-info_wind, #sp_2-info_wind, #sp_1-info_wind,
+/* Study icons and lvl elements in info books window */
+#info-plant_lvl_2, #info-plant_lvl_3, #info-plant_lvl_4, #info-plant_lvl_5, #info-cafe_lvl_2, #info-cafe_lvl_3, #info-cafe_lvl_4, #info-cafe_lvl_5,
+#info-study_plant_icon_2, #info-study_plant_icon_3, #info-study_plant_icon_4, #info-study_plant_icon_5, #info-study_cafe_icon_2, #info-study_cafe_icon_3, #info-study_cafe_icon_4, #info-study_cafe_icon_5,
+/* Menu options ************************************************************************** */
+#game-menu-options, #credits-window, #no-music-elem, #no-sound-elem, #lang-wind-opt,
+#consent-window, #yes-uc, #no-uc,
+/* Exit menus MA ************************************************************************* */
+#game-exit-menu,
+/* Messages */
+#game-messages,
+#mes_lvl_up,
+#mes-comp_study,
+#mes-main_wind, #mes_joy_img-main_wind,#mes_stm_img-main_wind,#mes_money_img-main_wind,#mes_study_img-main_wind,
+#mes-menu, #mes_joy_img-menu,#mes_stm_img-menu,#mes_money_img-menu,#mes_study_img-menu,
+#mes-reward,#wait-ads-mes, #reward-money,#book-1-reward,#book-2-reward,#book-3-reward,#book-4-reward,#book-5-reward,
+#mes-rate, 
+#mes-start, #img_exit_tutorial, #start_mes_close, #start_mes_1,  #start_mes_2,#start_mes_3,  #start_mes_4, #start_mes_5, #start_mes_6, 	
+	#start_mes_7, #start_mes_8, #start_mes_9, #start_mes_10, #start_mes_11, #start_mes_12
+{ 
+	display: none;
+}
+
+
+/* Job progress-bar */
+#progress-exp, #progress-exp-const {
+	y: 5%;
+	x: 28.5%;
+	width: 33.5%;
+	height: 3%;
+}
+/* Stamina progress-bar */
+#progress-stm, #progress-stm-const {
+	y: 11.8%;
+	x: 58%;
+	width: 30%;
+	height: 3%;
+}
+/* Joy progress-bar */
+#progress-joy, #progress-joy-const {
+	y: 11.8%;
+	x: 19.2%;
+	width: 30%;
+	height: 3%;
+}
+
+
+
+
